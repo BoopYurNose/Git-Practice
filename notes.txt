@@ -1,1 +1,3 @@
 "First Git notes" 
+
+"There is now more content inside this note thing"
