@@ -1,3 +1,5 @@
 "First Git notes" 
 
-"There is now more content inside this note thing"
+"There is now more content inside this note"
+
+"I am adding more text inside this different branch"
